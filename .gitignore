@@ -1,0 +1,8 @@
+# Logs
+*.log
+*.log.jsonl
+
+# Temp
+*.html.bak
+hackathon_raw.html
+hackathon_rules_raw.html
